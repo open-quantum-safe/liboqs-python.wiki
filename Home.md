@@ -55,3 +55,4 @@ _These issues can go into a release/project later_
 Deferred tasks
 * Refactor module level liboqs var so SO load time can be determined (not just on 1st import)
 * Supporting Python2 (requires debugging some examples as Sig tests don't match)
+* NIST branch wrapper? (would need to support the NIST Sig API)
