@@ -23,6 +23,7 @@ _These issues can go into a release/project later_
   - ~~Needs the binaries on OQS server~~
   - Unit tests to check failure conditions
   - Unit tests to check KATs??
+  - test_not_enabled() are broken as all are enabled and supported
   - run unit tests
   - run examples too
   - add test matrix for 3.x and up
